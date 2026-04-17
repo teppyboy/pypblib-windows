@@ -1,0 +1,95 @@
+Metadata-Version: 2.4
+Name: pypblib
+Version: 0.0.4
+Home-page: https://arcadia.hardlog.udl.cat/hlog-tools/pypblib
+Author: Carlos Ansótegui, Toni Pacheco, Josep Pon
+Author-email: Logic Optimization Group <carlos.ansotegui@udl.cat>
+License: MIT License
+        
+        Copyright (c) 2018 Carlos Ansótegui, Toni Pacheco, Josep Pon
+        
+        Permission is hereby granted, free of charge, to any person obtaining a copy
+        of this software and associated documentation files (the "Software"), to deal
+        in the Software without restriction, including without limitation the rights
+        to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+        copies of the Software, and to permit persons to whom the Software is
+        furnished to do so, subject to the following conditions:
+        
+        The above copyright notice and this permission notice shall be included in all
+        copies or substantial portions of the Software.
+        
+        THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+        IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+        FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+        AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+        LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+        OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+        SOFTWARE.
+        
+Project-URL: Homepage, https://arcadia.hardlog.udl.cat/hlog-tools/pypblib
+Classifier: Development Status :: 3 - Alpha
+Classifier: Intended Audience :: Developers
+Classifier: Intended Audience :: Science/Research
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.6
+Classifier: Programming Language :: Python :: 3.7
+Classifier: Programming Language :: Python :: 3.8
+Classifier: Programming Language :: Python :: 3.9
+Classifier: Programming Language :: Python :: 3.10
+Classifier: Programming Language :: Python :: 3.11
+Classifier: Programming Language :: Python :: 3.12
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.6
+Description-Content-Type: text/x-rst
+License-File: LICENSE.txt
+Dynamic: author
+Dynamic: home-page
+Dynamic: license-file
+
+PyPBLib
+=======
+
+PBLib Python3 Bindings
+
+Authors
+-------
+
+Logic Optimization Group @ University of Lleida
+ * Carlos Ansótegui
+ * Toni Pacheco
+ * Josep Pon
+
+Requirements
+------------
+
+The only requirement is a C/C++ compiler with C++11 support that can be
+accessed by *distutil*/*setuptools*.
+
+Documentation
+-------------
+
+The online documentation can be found here: http://ulog.udl.cat/static/doc/pypblib/html/index.html
+
+The API is documented using Sphinx, to build it: download the source files
+open a terminal in the Doc directory and type:
+
+`$ make html` or `$ make latexpdf`
+
+Installation
+------------
+
+To install the python module use the setup.py script located in the root of the
+project or (preferably) the pip3 package manager.
+
+`$ python3 setup.py install` or `pip3 install .`
+
+If you don't have *admin* privileges or just prefere to isntall the pacakge for
+your user only, add the **--user** flag to any of the commands above.
+
+Project Structure
+-----------------
+
+ * Doc: sphinx source code and scripts to build the documentation.
+ * External: C/C++ source code of third-party libraries.
+ * Modules: C/C++ code of the Python C-Extensions.
+
